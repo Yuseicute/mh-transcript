@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-13T11:48:45.107113+00:00",
+  "exported_at": "2026-12-13T13:11:51.560870+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -406,7 +406,8 @@
         1492836168985870387,
         1550421081935052914,
         1563450126641537118,
-        1223496931641135176
+        1223496931641135176,
+        1558745402520371322
       ]
     },
     {
@@ -1006,7 +1007,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 322",
+      "name": "📊・Members: 323",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1090,7 +1091,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 112",
+      "name": "⭐・Số Legit: 113",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1818,7 +1819,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・112-legit｜vouch-legit",
+      "name": "⭐・113-legit｜vouch-legit",
       "position": 13,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1851,17 +1852,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         }
@@ -2788,7 +2789,7 @@
   ],
   "store_data": {
     "order_count": 126,
-    "legit_count": 112,
+    "legit_count": 113,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -4176,6 +4177,18 @@
         "confirmed_at": "2026-12-13T11:48:07.179011+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-13T11:48:36.620255+00:00"
+      },
+      "MH127": {
+        "order_code": "MH127",
+        "san_pham": "12.4b ( trừ tiền thu donut)",
+        "amount": 230000,
+        "memo": "12 4b tru tien thu DU2LFJ",
+        "code6": "DU2LFJ",
+        "customer_id": 1176070069286092918,
+        "created_by": 1037272270734901298,
+        "channel_id": 1579816338317250695,
+        "status": "Chờ thanh toán",
+        "created_at": "2026-12-13T11:50:01.406758+00:00"
       }
     },
     "legit_records": [
@@ -4527,6 +4540,12 @@
         "customer_id": 1170668993682620449,
         "content": "+1 legit 303m (#MH125)",
         "created_at": "2026-12-13T11:07:09.117237+00:00"
+      },
+      {
+        "index": 113,
+        "customer_id": 1176070069286092918,
+        "content": "+1 legit thu 900m donut (#MH126)",
+        "created_at": "2026-12-13T11:49:02.167507+00:00"
       }
     ],
     "giveaways": {},
@@ -4666,7 +4685,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1581628545468338276,
+        "message_id": 1581639082721677395,
         "enabled": true
       }
     },
@@ -4750,7 +4769,7 @@
       "1570245590955335730": {
         "customers": 56,
         "vip": 8,
-        "legits": 112,
+        "legits": 113,
         "orders": 126
       },
       "1575012299914350652": {
@@ -5939,9 +5958,10 @@
       "1581575577830162493",
       "1581596045241090101",
       "1581601877521596517",
-      "1581628536173633557"
+      "1581628536173633557",
+      "1581639078581899396"
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_💰・doanh-thu｜12tr9"
+  "backup_reason": "channel_update_📊・Members: 323"
 }
