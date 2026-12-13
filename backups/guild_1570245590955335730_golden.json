@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-13T09:37:50.941876+00:00",
+  "exported_at": "2026-12-13T10:57:32.001201+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1118,7 +1118,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 124",
+      "name": "📦・Số Đơn: 125",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1870,7 +1870,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜124-đơn",
+      "name": "📦・order｜125-đơn",
       "position": 14,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1887,9 +1887,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -1903,9 +1903,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
@@ -2787,7 +2787,7 @@
     }
   ],
   "store_data": {
-    "order_count": 124,
+    "order_count": 125,
     "legit_count": 111,
     "order_details": {
       "MH1": {
@@ -4147,17 +4147,19 @@
       },
       "MH125": {
         "order_code": "MH125",
-        "san_pham": "1ely+1.9b",
-        "amount": 150000,
-        "memo": "1ely 1 9b 863WV8",
-        "code6": "863WV8",
-        "customer_id": 1223496931641135176,
+        "san_pham": "303m",
+        "amount": 10000,
+        "memo": "303m 5L7HU9",
+        "code6": "5L7HU9",
+        "customer_id": 1170668993682620449,
         "created_by": 1037272270734901298,
-        "channel_id": 1581599620792844328,
-        "status": "Đang xử lý",
-        "created_at": "2026-12-13T09:25:30.955418+00:00",
+        "channel_id": 1581606050128461885,
+        "status": "Hoàn thành",
+        "created_at": "2026-12-13T09:55:56.786800+00:00",
         "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-12-13T09:25:34.690140+00:00"
+        "confirmed_at": "2026-12-13T10:10:27.837855+00:00",
+        "done_by": 1037272270734901298,
+        "done_at": "2026-12-13T10:57:22.862885+00:00"
       }
     },
     "legit_records": [
@@ -4672,7 +4674,7 @@
       "1388468024276684994": 20000,
       "1306497488454422549": 335000,
       "1201108178935480404": 323000,
-      "1170668993682620449": 30000,
+      "1170668993682620449": 40000,
       "1551921638788825198": 120000,
       "1126505156415082506": 10000000,
       "1358646621495230484": 20000,
@@ -4727,7 +4729,7 @@
         "customers": 56,
         "vip": 8,
         "legits": 111,
-        "orders": 124
+        "orders": 125
       },
       "1575012299914350652": {
         "customers": 20,
@@ -4736,8 +4738,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1581601670117204121,
-    "revenue_total": 12771000,
+    "revenue_dashboard_msg_id": 1581626100847747115,
+    "revenue_total": 12781000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -5791,6 +5793,19 @@
         "timestamp": 1797153621,
         "vn_date": "2026-12-13",
         "receipt_msg_id": 1581601666568822847
+      },
+      {
+        "tx_id": "MH125",
+        "amount": 10000,
+        "product": "303m",
+        "customer_id": 1170668993682620449,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 12771000,
+        "total_after": 12781000,
+        "timestamp": 1797159446,
+        "vn_date": "2026-12-13",
+        "receipt_msg_id": 1581626099106971729
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -5892,5 +5907,5 @@
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "revenue_MH125"
 }
