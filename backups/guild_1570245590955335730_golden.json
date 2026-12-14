@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-14T11:09:00.417246+00:00",
+  "exported_at": "2026-12-14T12:07:00.418916+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -411,7 +411,8 @@
         1385865024345735168,
         1568240351150481463,
         1276172107411357738,
-        1497837861750312961
+        1497837861750312961,
+        1477658681251332167
       ]
     },
     {
@@ -1016,7 +1017,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 327",
+      "name": "📊・Members: 328",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1100,7 +1101,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 119",
+      "name": "⭐・Số Legit: 120",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1828,7 +1829,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・119-legit｜vouch-legit",
+      "name": "⭐・120-legit｜vouch-legit",
       "position": 13,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2798,7 +2799,7 @@
   ],
   "store_data": {
     "order_count": 134,
-    "legit_count": 119,
+    "legit_count": 120,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -4707,6 +4708,12 @@
         "customer_id": 1471092520695107667,
         "content": "+1 legit 1.5b (#MH132)",
         "created_at": "2026-12-14T04:58:17.493139+00:00"
+      },
+      {
+        "index": 120,
+        "customer_id": 1563450126641537118,
+        "content": "+1 legit 1b (#MH134)",
+        "created_at": "2026-12-14T11:09:00.540296+00:00"
       }
     ],
     "giveaways": {},
@@ -4857,7 +4864,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1581898103299113022,
+        "message_id": 1581991399966900255,
         "enabled": true
       }
     },
@@ -4948,7 +4955,7 @@
       "1570245590955335730": {
         "customers": 62,
         "vip": 8,
-        "legits": 119,
+        "legits": 120,
         "orders": 134
       },
       "1575012299914350652": {
@@ -6248,9 +6255,10 @@
       "1581688088978133023",
       "1581889810765848618",
       "1581889953363796141",
-      "1581898099637493781"
+      "1581898099637493781",
+      "1581991393750941781"
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "revenue_MH134"
+  "backup_reason": "channel_update_📊・Members: 328"
 }
