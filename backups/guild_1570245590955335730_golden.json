@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-15T11:28:59.828522+00:00",
+  "exported_at": "2026-12-15T11:44:31.688852+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -542,6 +542,7 @@
         1477658681251332167,
         1390376805592072302,
         1477991920738369656,
+        875995006576521287,
         1393510608904786013
       ]
     },
@@ -1062,7 +1063,7 @@
     {
       "old_id": 1576250168569761852,
       "kind": "voice",
-      "name": "🛒・Khách Hàng: 65",
+      "name": "🛒・Khách Hàng: 66",
       "position": 1,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1118,7 +1119,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 126",
+      "name": "⭐・Số Legit: 127",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1146,7 +1147,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 141",
+      "name": "📦・Số Đơn: 142",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1846,7 +1847,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・126-legit｜vouch-legit",
+      "name": "⭐・127-legit｜vouch-legit",
       "position": 13,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1898,7 +1899,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜141-đơn",
+      "name": "📦・order｜142-đơn",
       "position": 14,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1915,9 +1916,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
@@ -1931,9 +1932,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -2815,8 +2816,8 @@
     }
   ],
   "store_data": {
-    "order_count": 141,
-    "legit_count": 126,
+    "order_count": 142,
+    "legit_count": 127,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -4428,6 +4429,22 @@
         "confirmed_at": "2026-12-15T10:41:04.388907+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-15T10:44:49.872848+00:00"
+      },
+      "MH142": {
+        "order_code": "MH142",
+        "san_pham": "857m",
+        "amount": 30000,
+        "memo": "857m CDH8GM",
+        "code6": "CDH8GM",
+        "customer_id": 875995006576521287,
+        "created_by": 1037272270734901298,
+        "channel_id": 1582358786394292365,
+        "status": "Hoàn thành",
+        "created_at": "2026-12-15T11:30:15.729415+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-12-15T11:39:22.668203+00:00",
+        "done_by": 1037272270734901298,
+        "done_at": "2026-12-15T11:40:53.275867+00:00"
       }
     },
     "legit_records": [
@@ -4863,6 +4880,12 @@
         "customer_id": 1393510608904786013,
         "content": "+1 legit 1elytra (#MH140)",
         "created_at": "2026-12-15T10:49:03.318955+00:00"
+      },
+      {
+        "index": 127,
+        "customer_id": 875995006576521287,
+        "content": "+1 legit 857m (#MH142)",
+        "created_at": "2026-12-15T11:44:27.557123+00:00"
       }
     ],
     "giveaways": {},
@@ -5024,7 +5047,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1582348764197421117,
+        "message_id": 1582362706831482925,
         "enabled": true
       }
     },
@@ -5094,7 +5117,8 @@
       "1390376805592072302": 15000,
       "1477991920738369656": 55000,
       "1477658681251332167": 70000,
-      "1393510608904786013": 110000
+      "1393510608904786013": 110000,
+      "875995006576521287": 30000
     },
     "ticket_guild_total_counters": {
       "1570245590955335730": 201
@@ -5117,10 +5141,10 @@
     },
     "welcome_stats_high_water": {
       "1570245590955335730": {
-        "customers": 65,
+        "customers": 66,
         "vip": 8,
-        "legits": 126,
-        "orders": 141
+        "legits": 127,
+        "orders": 142
       },
       "1575012299914350652": {
         "customers": 20,
@@ -5129,8 +5153,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1582346699299365186,
-    "revenue_total": 13757000,
+    "revenue_dashboard_msg_id": 1582361822865129613,
+    "revenue_total": 13787000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -6392,6 +6416,19 @@
         "timestamp": 1797331250,
         "vn_date": "2026-12-15",
         "receipt_msg_id": 1582346696166211766
+      },
+      {
+        "tx_id": "MH142",
+        "amount": 30000,
+        "product": "857m",
+        "customer_id": 875995006576521287,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 13757000,
+        "total_after": 13787000,
+        "timestamp": 1797334855,
+        "vn_date": "2026-12-15",
+        "receipt_msg_id": 1582361820881092740
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -6504,9 +6541,10 @@
       "1582038720155230331",
       "1582322745629343826",
       "1582346888823447644",
-      "1582348758987841648"
+      "1582348758987841648",
+      "1582362702318407701"
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "channel_update_⭐・127-legit｜vouch-legit"
 }
