@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-15T07:44:50.590963+00:00",
+  "exported_at": "2026-12-15T07:55:00.603952+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -421,7 +421,8 @@
         950012347425099816,
         1514629957400400044,
         875995006576521287,
-        1275314452279070794
+        1275314452279070794,
+        1564247290410049622
       ]
     },
     {
@@ -1029,7 +1030,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 337",
+      "name": "📊・Members: 338",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -6417,5 +6418,5 @@
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "channel_update_📊・Members: 338"
 }
