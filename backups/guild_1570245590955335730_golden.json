@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-15T10:40:55.677329+00:00",
+  "exported_at": "2026-12-15T10:44:57.453226+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1118,7 +1118,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 124",
+      "name": "⭐・Số Legit: 125",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1146,7 +1146,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 140",
+      "name": "📦・Số Đơn: 141",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1846,7 +1846,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・124-legit｜vouch-legit",
+      "name": "⭐・125-legit｜vouch-legit",
       "position": 13,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1879,17 +1879,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         }
@@ -1898,7 +1898,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜140-đơn",
+      "name": "📦・order｜141-đơn",
       "position": 14,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2815,8 +2815,8 @@
     }
   ],
   "store_data": {
-    "order_count": 140,
-    "legit_count": 124,
+    "order_count": 141,
+    "legit_count": 125,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -4425,9 +4425,9 @@
         "status": "Hoàn thành",
         "created_at": "2026-12-15T10:29:53.529614+00:00",
         "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-12-15T10:31:34.078186+00:00",
+        "confirmed_at": "2026-12-15T10:41:04.388907+00:00",
         "done_by": 1037272270734901298,
-        "done_at": "2026-12-15T10:40:46.864543+00:00"
+        "done_at": "2026-12-15T10:44:49.872848+00:00"
       }
     },
     "legit_records": [
@@ -4851,6 +4851,12 @@
         "customer_id": 1329843387393773702,
         "content": "+1 legit 2b (#MH139)",
         "created_at": "2026-12-15T09:05:40.974640+00:00"
+      },
+      {
+        "index": 125,
+        "customer_id": 1482638769520775188,
+        "content": "+1 legit 1elytra (#MH140)",
+        "created_at": "2026-12-15T10:41:37.171171+00:00"
       }
     ],
     "giveaways": {},
@@ -5010,7 +5016,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1582322749840429167,
+        "message_id": 1582346892908433448,
         "enabled": true
       }
     },
@@ -5080,7 +5086,7 @@
       "1390376805592072302": 15000,
       "1477991920738369656": 55000,
       "1477658681251332167": 70000,
-      "1393510608904786013": 55000
+      "1393510608904786013": 110000
     },
     "ticket_guild_total_counters": {
       "1570245590955335730": 199
@@ -5105,8 +5111,8 @@
       "1570245590955335730": {
         "customers": 65,
         "vip": 8,
-        "legits": 124,
-        "orders": 140
+        "legits": 125,
+        "orders": 141
       },
       "1575012299914350652": {
         "customers": 20,
@@ -6488,9 +6494,10 @@
       "1582008829682524221",
       "1582023733038678099",
       "1582038720155230331",
-      "1582322745629343826"
+      "1582322745629343826",
+      "1582346888823447644"
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "revenue_MH140"
+  "backup_reason": "channel_update_📦・order｜141-đơn"
 }
