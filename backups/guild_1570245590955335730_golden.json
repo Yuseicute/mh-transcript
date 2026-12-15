@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-15T15:13:17.290740+00:00",
+  "exported_at": "2026-12-15T15:43:16.463603+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -426,7 +426,8 @@
         1393510608904786013,
         1247135539933614100,
         1038301048948932688,
-        1580589916176384093
+        1580589916176384093,
+        1312297731624276041
       ]
     },
     {
@@ -1035,7 +1036,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 342",
+      "name": "📊・Members: 343",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -4448,17 +4449,15 @@
       },
       "MH143": {
         "order_code": "MH143",
-        "san_pham": "2b",
-        "amount": 70000,
-        "memo": "2b RBQRWS",
-        "code6": "RBQRWS",
-        "customer_id": 1477658681251332167,
+        "san_pham": "10b",
+        "amount": 300000,
+        "memo": "10b KZDTWB",
+        "code6": "KZDTWB",
+        "customer_id": 1569287987597156384,
         "created_by": 1037272270734901298,
-        "channel_id": 1582410565098410118,
-        "status": "Đang xử lý",
-        "created_at": "2026-12-15T14:55:04.431404+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-12-15T15:02:07.650542+00:00"
+        "channel_id": 1582415241096990814,
+        "status": "Chờ thanh toán",
+        "created_at": "2026-12-15T15:14:03.085388+00:00"
       }
     },
     "legit_records": [
@@ -6563,5 +6562,5 @@
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "channel_update_📊・Members: 343"
 }
