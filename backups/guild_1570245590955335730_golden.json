@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-18T09:22:25.862659+00:00",
+  "exported_at": "2026-12-18T10:38:19.075824+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1037,6 +1037,46 @@
           "role_name": "@everyone",
           "allow": 87969520290896,
           "deny": 7882247193550848
+        }
+      ]
+    },
+    {
+      "old_id": 1583433206773059697,
+      "kind": "text",
+      "name": "rules",
+      "position": 0,
+      "parent_old_id": null,
+      "parent_name": null,
+      "topic": "",
+      "nsfw": false,
+      "slowmode_delay": 0,
+      "overwrites": [
+        {
+          "kind": "everyone",
+          "target_id": 1570245590955335730,
+          "role_name": "@everyone",
+          "allow": 0,
+          "deny": 2048
+        }
+      ]
+    },
+    {
+      "old_id": 1583433207301546006,
+      "kind": "text",
+      "name": "moderator-only",
+      "position": 0,
+      "parent_old_id": null,
+      "parent_name": null,
+      "topic": "",
+      "nsfw": false,
+      "slowmode_delay": 0,
+      "overwrites": [
+        {
+          "kind": "everyone",
+          "target_id": 1570245590955335730,
+          "role_name": "@everyone",
+          "allow": 0,
+          "deny": 1024
         }
       ]
     },
@@ -4441,6 +4481,18 @@
         "confirmed_at": "2026-12-18T09:15:42.800852+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-18T09:15:53.725883+00:00"
+      },
+      "MH148": {
+        "order_code": "MH148",
+        "san_pham": "2.5b",
+        "amount": 88000,
+        "memo": "2 5b RFVPLJ",
+        "code6": "RFVPLJ",
+        "customer_id": 1306497488454422549,
+        "created_by": 1037272270734901298,
+        "channel_id": 1582771567497318592,
+        "status": "Chờ thanh toán",
+        "created_at": "2026-12-18T09:29:58.296111+00:00"
       }
     },
     "legit_records": [
@@ -6651,5 +6703,5 @@
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_⭐・131-legit｜vouch-legit"
+  "backup_reason": "channel_create_moderator-only"
 }
