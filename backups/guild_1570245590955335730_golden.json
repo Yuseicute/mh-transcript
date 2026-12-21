@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-21T08:23:33.964594+00:00",
+  "exported_at": "2026-12-21T08:26:17.561587+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1194,7 +1194,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 139",
+      "name": "⭐・Số Legit: 140",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1922,7 +1922,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・139-legit｜vouch-legit",
+      "name": "⭐・140-legit｜vouch-legit",
       "position": 15,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2892,7 +2892,7 @@
   ],
   "store_data": {
     "order_count": 158,
-    "legit_count": 139,
+    "legit_count": 140,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -5287,6 +5287,12 @@
         "customer_id": 1384353301444821012,
         "content": "+1 legit 250m (#MH157)",
         "created_at": "2026-12-21T06:54:15.268291+00:00"
+      },
+      {
+        "index": 140,
+        "customer_id": 1366643886356697148,
+        "content": "+1 legit 2b (#MH158)",
+        "created_at": "2026-12-21T08:26:13.345089+00:00"
       }
     ],
     "giveaways": {},
@@ -5485,7 +5491,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1584464003462078566,
+        "message_id": 1584487146251616344,
         "enabled": true
       }
     },
@@ -5587,7 +5593,7 @@
       "1570245590955335730": {
         "customers": 70,
         "vip": 9,
-        "legits": 139,
+        "legits": 140,
         "orders": 158
       },
       "1575012299914350652": {
@@ -7206,9 +7212,10 @@
       "1584455143372365906",
       "1584457582452678700",
       "1584457709854392421",
-      "1584463998110273597"
+      "1584463998110273597",
+      "1584487141902262365"
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "revenue_MH158"
+  "backup_reason": "channel_update_⭐・140-legit｜vouch-legit"
 }
