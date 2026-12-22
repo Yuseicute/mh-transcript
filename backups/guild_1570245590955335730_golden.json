@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-22T04:08:07.639319+00:00",
+  "exported_at": "2026-12-22T04:15:42.223403+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1225,7 +1225,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 166",
+      "name": "📦・Số Đơn: 167",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1977,7 +1977,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜166-đơn",
+      "name": "📦・order｜167-đơn",
       "position": 16,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1994,9 +1994,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -2010,9 +2010,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
@@ -2894,7 +2894,7 @@
     }
   ],
   "store_data": {
-    "order_count": 166,
+    "order_count": 167,
     "legit_count": 148,
     "order_details": {
       "MH1": {
@@ -4905,6 +4905,22 @@
         "confirmed_at": "2026-12-22T00:50:13.978459+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-22T00:50:20.088960+00:00"
+      },
+      "MH167": {
+        "order_code": "MH167",
+        "san_pham": "850m",
+        "amount": 40000,
+        "memo": "850m JQVGXR",
+        "code6": "JQVGXR",
+        "customer_id": 1543598205365784639,
+        "created_by": 1037272270734901298,
+        "channel_id": 1584455524219355196,
+        "status": "Hoàn thành",
+        "created_at": "2026-12-22T04:15:22.054944+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-12-22T04:15:27.644637+00:00",
+        "done_by": 1037272270734901298,
+        "done_at": "2026-12-22T04:15:34.306780+00:00"
       }
     },
     "legit_records": [
@@ -5753,7 +5769,7 @@
       "1569287987597156384": 600000,
       "1247029161910993010": 20000,
       "1496816240780513362": 130000,
-      "1543598205365784639": 949000,
+      "1543598205365784639": 989000,
       "1384353301444821012": 10000,
       "1366643886356697148": 80000,
       "1113238171640139918": 50000
@@ -5782,7 +5798,7 @@
         "customers": 71,
         "vip": 9,
         "legits": 148,
-        "orders": 166
+        "orders": 167
       },
       "1575012299914350652": {
         "customers": 20,
@@ -5791,8 +5807,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1584734824537522241,
-    "revenue_total": 18044000,
+    "revenue_dashboard_msg_id": 1584786470047187066,
+    "revenue_total": 18084000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -7379,6 +7395,19 @@
         "timestamp": 1797900623,
         "vn_date": "2026-12-22",
         "receipt_msg_id": 1584734820758462525
+      },
+      {
+        "tx_id": "MH167",
+        "amount": 40000,
+        "product": "850m",
+        "customer_id": 1543598205365784639,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 18044000,
+        "total_after": 18084000,
+        "timestamp": 1797912936,
+        "vn_date": "2026-12-22",
+        "receipt_msg_id": 1584786467408838788
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -7517,5 +7546,5 @@
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_📊・Members: 363"
+  "backup_reason": "revenue_MH167"
 }
