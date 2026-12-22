@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-22T04:17:18.166209+00:00",
+  "exported_at": "2026-12-22T04:19:26.268130+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1225,7 +1225,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 167",
+      "name": "📦・Số Đơn: 168",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1977,7 +1977,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜167-đơn",
+      "name": "📦・order｜168-đơn",
       "position": 16,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2894,7 +2894,7 @@
     }
   ],
   "store_data": {
-    "order_count": 167,
+    "order_count": 168,
     "legit_count": 149,
     "order_details": {
       "MH1": {
@@ -4921,6 +4921,22 @@
         "confirmed_at": "2026-12-22T04:15:27.644637+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-22T04:15:34.306780+00:00"
+      },
+      "MH168": {
+        "order_code": "MH168",
+        "san_pham": "2elytra",
+        "amount": 110000,
+        "memo": "2elytra DMS3YB",
+        "code6": "DMS3YB",
+        "customer_id": 1543598205365784639,
+        "created_by": 1037272270734901298,
+        "channel_id": 1584455524219355196,
+        "status": "Hoàn thành",
+        "created_at": "2026-12-22T04:19:08.007130+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-12-22T04:19:12.264194+00:00",
+        "done_by": 1037272270734901298,
+        "done_at": "2026-12-22T04:19:18.792445+00:00"
       }
     },
     "legit_records": [
@@ -5775,7 +5791,7 @@
       "1569287987597156384": 600000,
       "1247029161910993010": 20000,
       "1496816240780513362": 130000,
-      "1543598205365784639": 989000,
+      "1543598205365784639": 1099000,
       "1384353301444821012": 10000,
       "1366643886356697148": 80000,
       "1113238171640139918": 50000
@@ -5804,7 +5820,7 @@
         "customers": 71,
         "vip": 9,
         "legits": 149,
-        "orders": 167
+        "orders": 168
       },
       "1575012299914350652": {
         "customers": 20,
@@ -5814,7 +5830,7 @@
       }
     },
     "revenue_dashboard_msg_id": 1584786470047187066,
-    "revenue_total": 18084000,
+    "revenue_total": 18194000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -7414,6 +7430,19 @@
         "timestamp": 1797912936,
         "vn_date": "2026-12-22",
         "receipt_msg_id": 1584786467408838788
+      },
+      {
+        "tx_id": "MH168",
+        "amount": 110000,
+        "product": "2elytra",
+        "customer_id": 1543598205365784639,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 18084000,
+        "total_after": 18194000,
+        "timestamp": 1797913161,
+        "vn_date": "2026-12-22",
+        "receipt_msg_id": 1584787409667629220
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -7553,5 +7582,5 @@
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "channel_update_📦・order｜168-đơn"
 }
