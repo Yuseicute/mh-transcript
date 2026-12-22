@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-22T14:06:33.377658+00:00",
+  "exported_at": "2026-12-22T14:56:00.706057+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1720,7 +1720,7 @@
     {
       "old_id": 1580577263345213600,
       "kind": "text",
-      "name": "🏴‍☠️・blox-fruit",
+      "name": "🏴‍☠️・deal",
       "position": 11,
       "parent_old_id": 1576224251382595815,
       "parent_name": "==========  SHOP/STOCK ==========",
@@ -1737,9 +1737,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -1753,9 +1753,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
@@ -7631,5 +7631,5 @@
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_⭐・151-legit｜vouch-legit"
+  "backup_reason": "channel_update_==========  SHOP/STOCK =========="
 }
