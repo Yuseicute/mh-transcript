@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-23T05:16:55.174235+00:00",
+  "exported_at": "2026-12-23T05:23:07.890866+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -581,7 +581,8 @@
         1393510608904786013,
         1247029161910993010,
         1366643886356697148,
-        1496816240780513362
+        1496816240780513362,
+        1129342457071534080
       ]
     },
     {
@@ -1147,7 +1148,7 @@
     {
       "old_id": 1576250168569761852,
       "kind": "voice",
-      "name": "🛒・Khách Hàng: 71",
+      "name": "🛒・Khách Hàng: 72",
       "position": 1,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1231,7 +1232,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 171",
+      "name": "📦・Số Đơn: 172",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1983,7 +1984,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜171-đơn",
+      "name": "📦・order｜172-đơn",
       "position": 16,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2000,9 +2001,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -2016,9 +2017,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
@@ -2849,7 +2850,7 @@
     {
       "old_id": 1576257867353165954,
       "kind": "text",
-      "name": "💰・doanh-thu｜18tr5",
+      "name": "💰・doanh-thu｜18tr9",
       "position": 34,
       "parent_old_id": 1576233712851488858,
       "parent_name": "=== STAFF CONTROL ===",
@@ -2874,17 +2875,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 125952,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 125952,
           "deny": 0
         },
@@ -2900,7 +2901,7 @@
     }
   ],
   "store_data": {
-    "order_count": 171,
+    "order_count": 172,
     "legit_count": 152,
     "order_details": {
       "MH1": {
@@ -4991,6 +4992,22 @@
         "confirmed_at": "2026-12-22T17:41:18.723064+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-22T17:41:22.997114+00:00"
+      },
+      "MH172": {
+        "order_code": "MH172",
+        "san_pham": "thu 550m donut",
+        "amount": 121000,
+        "memo": "thu 550m donut ZZ3VL3",
+        "code6": "ZZ3VL3",
+        "customer_id": 1129342457071534080,
+        "created_by": 1037272270734901298,
+        "channel_id": 1585164361624981564,
+        "status": "Hoàn thành",
+        "created_at": "2026-12-23T05:20:57.857192+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-12-23T05:21:07.129826+00:00",
+        "done_by": 1037272270734901298,
+        "done_at": "2026-12-23T05:22:58.333974+00:00"
       }
     },
     "legit_records": [
@@ -5787,7 +5804,8 @@
       "1584783433547260039": 1496816240780513362,
       "1584826604851302470": 1531586811661652002,
       "1584826622308261949": 1531586811661652002,
-      "1584855552725614724": 1400324603221381344
+      "1584855552725614724": 1400324603221381344,
+      "1585164361624981564": 1129342457071534080
     },
     "sticky_channels": {
       "1576229419754725426": {
@@ -5869,10 +5887,11 @@
       "1543598205365784639": 1758000,
       "1384353301444821012": 10000,
       "1366643886356697148": 80000,
-      "1113238171640139918": 50000
+      "1113238171640139918": 50000,
+      "1129342457071534080": 121000
     },
     "ticket_guild_total_counters": {
-      "1570245590955335730": 249
+      "1570245590955335730": 250
     },
     "welcome_stats_channels": {
       "1570245590955335730": {
@@ -5892,10 +5911,10 @@
     },
     "welcome_stats_high_water": {
       "1570245590955335730": {
-        "customers": 71,
+        "customers": 72,
         "vip": 9,
         "legits": 152,
-        "orders": 171
+        "orders": 172
       },
       "1575012299914350652": {
         "customers": 20,
@@ -5904,8 +5923,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1584989266394484948,
-    "revenue_total": 18853000,
+    "revenue_dashboard_msg_id": 1585165825072046254,
+    "revenue_total": 18974000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -7557,6 +7576,19 @@
         "timestamp": 1797961287,
         "vn_date": "2026-12-23",
         "receipt_msg_id": 1584989264213577881
+      },
+      {
+        "tx_id": "MH172",
+        "amount": 121000,
+        "product": "thu 550m donut",
+        "customer_id": 1129342457071534080,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 18853000,
+        "total_after": 18974000,
+        "timestamp": 1798003381,
+        "vn_date": "2026-12-23",
+        "receipt_msg_id": 1585165819594407967
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -7699,5 +7731,5 @@
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_📊・Members: 369"
+  "backup_reason": "revenue_MH172"
 }
