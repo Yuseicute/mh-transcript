@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-23T05:40:14.433578+00:00",
+  "exported_at": "2026-12-23T05:47:26.464516+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1233,7 +1233,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 173",
+      "name": "📦・Số Đơn: 174",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1985,7 +1985,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜173-đơn",
+      "name": "📦・order｜174-đơn",
       "position": 16,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2002,9 +2002,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
@@ -2018,9 +2018,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -2851,7 +2851,7 @@
     {
       "old_id": 1576257867353165954,
       "kind": "text",
-      "name": "💰・doanh-thu｜19tr",
+      "name": "💰・doanh-thu｜19tr1",
       "position": 34,
       "parent_old_id": 1576233712851488858,
       "parent_name": "=== STAFF CONTROL ===",
@@ -2876,17 +2876,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 125952,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 125952,
           "deny": 0
         },
@@ -2902,7 +2902,7 @@
     }
   ],
   "store_data": {
-    "order_count": 173,
+    "order_count": 174,
     "legit_count": 154,
     "order_details": {
       "MH1": {
@@ -5035,8 +5035,12 @@
         "customer_id": 1543598205365784639,
         "created_by": 1037272270734901298,
         "channel_id": 1584455524219355196,
-        "status": "Chờ thanh toán",
-        "created_at": "2026-12-23T05:40:10.097827+00:00"
+        "status": "Hoàn thành",
+        "created_at": "2026-12-23T05:40:10.097827+00:00",
+        "confirmed_by": 1543598205365784639,
+        "confirmed_at": "2026-12-23T05:40:30.654950+00:00",
+        "done_by": 1037272270734901298,
+        "done_at": "2026-12-23T05:47:17.345488+00:00"
       }
     },
     "legit_records": [
@@ -5926,7 +5930,7 @@
       "1569287987597156384": 600000,
       "1247029161910993010": 20000,
       "1496816240780513362": 130000,
-      "1543598205365784639": 1758000,
+      "1543598205365784639": 1793000,
       "1384353301444821012": 10000,
       "1366643886356697148": 80000,
       "1113238171640139918": 50000,
@@ -5957,7 +5961,7 @@
         "customers": 73,
         "vip": 9,
         "legits": 154,
-        "orders": 173
+        "orders": 174
       },
       "1575012299914350652": {
         "customers": 20,
@@ -5966,8 +5970,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1585169431003402241,
-    "revenue_total": 19079000,
+    "revenue_dashboard_msg_id": 1585171942560768073,
+    "revenue_total": 19114000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -7645,6 +7649,19 @@
         "timestamp": 1798004241,
         "vn_date": "2026-12-23",
         "receipt_msg_id": 1585169428650393635
+      },
+      {
+        "tx_id": "MH174",
+        "amount": 35000,
+        "product": "1b",
+        "customer_id": 1543598205365784639,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 19079000,
+        "total_after": 19114000,
+        "timestamp": 1798004840,
+        "vn_date": "2026-12-23",
+        "receipt_msg_id": 1585171939759235205
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -7789,5 +7806,5 @@
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "channel_update_⭐・154-legit｜vouch-legit"
+  "backup_reason": "revenue_MH174"
 }
