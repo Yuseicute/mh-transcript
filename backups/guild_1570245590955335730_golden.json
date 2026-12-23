@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-23T05:37:27.533923+00:00",
+  "exported_at": "2026-12-23T05:40:14.433578+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1205,7 +1205,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 153",
+      "name": "⭐・Số Legit: 154",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1933,7 +1933,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・153-legit｜vouch-legit",
+      "name": "⭐・154-legit｜vouch-legit",
       "position": 15,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2903,7 +2903,7 @@
   ],
   "store_data": {
     "order_count": 173,
-    "legit_count": 153,
+    "legit_count": 154,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -5025,6 +5025,18 @@
         "confirmed_at": "2026-12-23T05:35:59.146995+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-23T05:37:18.699028+00:00"
+      },
+      "MH174": {
+        "order_code": "MH174",
+        "san_pham": "1b",
+        "amount": 35000,
+        "memo": "1b 6K7BZY",
+        "code6": "6K7BZY",
+        "customer_id": 1543598205365784639,
+        "created_by": 1037272270734901298,
+        "channel_id": 1584455524219355196,
+        "status": "Chờ thanh toán",
+        "created_at": "2026-12-23T05:40:10.097827+00:00"
       }
     },
     "legit_records": [
@@ -5622,6 +5634,12 @@
         "customer_id": 1129342457071534080,
         "content": "+1 legit thu 550m donut (#MH172)",
         "created_at": "2026-12-23T05:23:08.717828+00:00"
+      },
+      {
+        "index": 154,
+        "customer_id": 1247867936270585891,
+        "content": "+1 legit thu 480m donut (#MH173)",
+        "created_at": "2026-12-23T05:40:10.201051+00:00"
       }
     ],
     "giveaways": {},
@@ -5833,7 +5851,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1585165851085246516,
+        "message_id": 1585170134685978696,
         "enabled": true
       }
     },
@@ -5938,7 +5956,7 @@
       "1570245590955335730": {
         "customers": 73,
         "vip": 9,
-        "legits": 153,
+        "legits": 154,
         "orders": 173
       },
       "1575012299914350652": {
@@ -7766,9 +7784,10 @@
       "1584787452416233504",
       "1584935158715514992",
       "1584988977939615866",
-      "1585165842969272332"
+      "1585165842969272332",
+      "1585170129120010413"
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "revenue_MH173"
+  "backup_reason": "channel_update_⭐・154-legit｜vouch-legit"
 }
