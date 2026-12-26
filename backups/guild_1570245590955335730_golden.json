@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-26T09:33:48.262699+00:00",
+  "exported_at": "2026-12-26T09:36:31.036320+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1216,7 +1216,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 168",
+      "name": "⭐・Số Legit: 169",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1944,7 +1944,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・168-legit｜vouch-legit",
+      "name": "⭐・169-legit｜vouch-legit",
       "position": 15,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2914,7 +2914,7 @@
   ],
   "store_data": {
     "order_count": 188,
-    "legit_count": 168,
+    "legit_count": 169,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -5963,6 +5963,12 @@
         "customer_id": 1262072570992398456,
         "content": "+1 legit thu 700m donut (#MH187)",
         "created_at": "2026-12-26T07:41:54.615985+00:00"
+      },
+      {
+        "index": 169,
+        "customer_id": 1294565864443482206,
+        "content": "+1 legit thu300m donut (#MH188)",
+        "created_at": "2026-12-26T09:36:26.323303+00:00"
       }
     ],
     "giveaways": {},
@@ -6187,7 +6193,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1586287934448074844,
+        "message_id": 1586316757260566688,
         "enabled": true
       }
     },
@@ -6294,7 +6300,7 @@
       "1570245590955335730": {
         "customers": 74,
         "vip": 10,
-        "legits": 168,
+        "legits": 169,
         "orders": 188
       },
       "1575012299914350652": {
@@ -8332,9 +8338,10 @@
       "1585547262615093349",
       "1586248226141642824",
       "1586265311076683858",
-      "1586287930228609097"
+      "1586287930228609097",
+      "1586316752193847327"
     ],
     "processed_order_msg_ids": []
   },
-  "backup_reason": "revenue_MH188"
+  "backup_reason": "channel_update_⭐・169-legit｜vouch-legit"
 }
